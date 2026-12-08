@@ -3,10 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Salon4Men — For Gentlemen's</title>
+<title>Coiffeur &amp; Barbier Homme à Nice — Salon4Men</title>
+<meta name="description" content="Salon4Men, coiffeur barbier pour homme à Nice (06300). Coupe sur mesure, taille de barbe et conseils, 5 av. de la République — à 2 min du tram Palais des Expositions. Réservation en ligne.">
+<link rel="canonical" href="https://salon4men.fr/">
+
+<!-- Favicon -->
+<link rel="icon" href="assets/images/logo/logo_vecto_s4m.svg" type="image/svg+xml">
+
+<!-- Open Graph / partages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salon4Men">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://salon4men.fr/">
+<meta property="og:title" content="Coiffeur &amp; Barbier Homme à Nice — Salon4Men">
+<meta property="og:description" content="Coupe sur mesure, taille de barbe et conseils, au cœur de Nice. For Gentlemen's.">
+<meta property="og:image" content="https://salon4men.fr/assets/images/og-salon4men.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Georgia:ital@0;1&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Données structurées (Google : horaires, adresse, téléphone) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "@id": "https://salon4men.fr/#salon",
+  "name": "Salon4Men",
+  "description": "Salon de coiffure et barbier pour homme à Nice : coupe sur mesure, taille de barbe, coloration et conseils.",
+  "url": "https://salon4men.fr/",
+  "telephone": "+33493567696",
+  "image": "https://salon4men.fr/assets/images/og-salon4men.jpg",
+  "logo": "https://salon4men.fr/assets/images/logo/logo_vecto_s4m.svg",
+  "priceRange": "€€",
+  "currenciesAccepted": "EUR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5 avenue de la République",
+    "postalCode": "06300",
+    "addressLocality": "Nice",
+    "addressRegion": "Alpes-Maritimes",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.7061676,
+    "longitude": 7.2833189
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=SALON4MEN%2C%205%20avenue%20de%20la%20R%C3%A9publique%2C%2006300%20Nice",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday"], "opens": "00:00", "closes": "00:00" }
+  ],
+  "areaServed": { "@type": "City", "name": "Nice" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coupe homme" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taille de barbe" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coloration" } }
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.planity.com/salon-4men-06300-nice",
+      "inLanguage": "fr-FR",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    },
+    "result": { "@type": "Reservation", "name": "Rendez-vous au Salon4Men" }
+  },
+  "sameAs": [
+    "https://www.instagram.com/salon4men/",
+    "https://www.planity.com/salon-4men-06300-nice"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -28,13 +103,13 @@
   <div class="hero-left">
     <div class="hero-tag">
       <span class="diamond"></span>
-      <span>For Gentlemen's — Nice</span>
+      <h1>Coiffeur &amp; Barbier Homme à Nice</h1>
       <span class="diamond"></span>
     </div>
 
-    <h1 class="hero-quote">
+    <p class="hero-quote">
       « On ne choisit pas<br>le moment. Mais on peut<br>choisir d'être <em>prêt.</em> »
-    </h1>
+    </p>
 
     <div class="hero-divider">
       <div class="hero-divider-line"></div>
@@ -337,7 +412,15 @@
     <div class="infos-left reveal">
       <div class="info-badge">
         <div class="info-badge-icon">📍</div>
-        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">Situé en centre ville</p>
+        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">
+          <strong>Salon4Men</strong><br>5 avenue de la République<br>06300 Nice
+        </p>
+      </div>
+      <div class="info-badge">
+        <div class="info-badge-icon">📞</div>
+        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">
+          <a href="tel:+33493567696" style="color:inherit;text-decoration:none;">04 93 56 76 96</a>
+        </p>
       </div>
       <div class="info-badge">
         <div class="info-badge-icon">🚊</div>
@@ -360,8 +443,8 @@
     <div class="map-frame reveal" style="transition-delay:0.2s">
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2884.2108243094576!2d7.283318899999999!3d43.7061676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cddab69305a959%3A0xf587d5840de7ceee!2sSALON4MEN!5e0!3m2!1sfr!2sfr!4v1776030294484!5m2!1sfr!2sfr" width="800" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <div class="map-cta">
-        <span class="map-address">Nice, Alpes-Maritimes</span>
-        <a href="https://maps.google.com" target="_blank" class="map-directions">Itinéraire →</a>
+        <span class="map-address">5 avenue de la République, 06300 Nice</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=SALON4MEN%2C%205%20avenue%20de%20la%20R%C3%A9publique%2C%2006300%20Nice" target="_blank" rel="noopener" class="map-directions">Itinéraire →</a>
       </div>
     </div>
   </div>
@@ -450,8 +533,8 @@
 
     <ul class="footer-links">
       <li><a href="#services">Services</a></li>
-            <li><a href="#">Mentions légales</a></li>
-      <li><a href="#">Confidentialité</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="mentions-legales.html#confidentialite">Confidentialité</a></li>
     </ul>
 
     <p class="footer-copy">© 2025 Salon4Men — All rights reserved.</p>

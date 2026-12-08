@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://salon4men.fr/sitemap.xml
