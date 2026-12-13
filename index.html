@@ -3,22 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Salon4Men — For Gentlemen's</title>
+<title>Coiffeur &amp; Barbier Homme à Nice — Salon4Men</title>
+<meta name="description" content="Salon4Men, coiffeur barbier pour homme à Nice (06300). Coupe sur mesure, taille de barbe et conseils, 5 av. de la République — à 2 min du tram Palais des Expositions. Réservation en ligne.">
+<link rel="canonical" href="https://salon4men.fr/">
+
+<!-- Favicon -->
+<link rel="icon" href="assets/images/logo/logo_vecto_s4m.svg" type="image/svg+xml">
+
+<!-- Open Graph / partages -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salon4Men">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://salon4men.fr/">
+<meta property="og:title" content="Coiffeur &amp; Barbier Homme à Nice — Salon4Men">
+<meta property="og:description" content="Coupe sur mesure, taille de barbe et conseils, au cœur de Nice. For Gentlemen's.">
+<meta property="og:image" content="https://salon4men.fr/assets/images/og-salon4men.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Georgia:ital@0;1&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Données structurées (Google : horaires, adresse, téléphone) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "@id": "https://salon4men.fr/#salon",
+  "name": "Salon4Men",
+  "description": "Salon de coiffure et barbier pour homme à Nice : coupe sur mesure, taille de barbe, coloration et conseils.",
+  "url": "https://salon4men.fr/",
+  "telephone": "+33493567696",
+  "image": "https://salon4men.fr/assets/images/og-salon4men.jpg",
+  "logo": "https://salon4men.fr/assets/images/logo/logo_vecto_s4m.svg",
+  "priceRange": "€€",
+  "currenciesAccepted": "EUR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5 avenue de la République",
+    "postalCode": "06300",
+    "addressLocality": "Nice",
+    "addressRegion": "Alpes-Maritimes",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.7061676,
+    "longitude": 7.2833189
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=SALON4MEN%2C%205%20avenue%20de%20la%20R%C3%A9publique%2C%2006300%20Nice",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday"], "opens": "00:00", "closes": "00:00" }
+  ],
+  "areaServed": { "@type": "City", "name": "Nice" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coupe homme" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taille de barbe" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coloration" } }
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.planity.com/salon-4men-06300-nice",
+      "inLanguage": "fr-FR",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    },
+    "result": { "@type": "Reservation", "name": "Rendez-vous au Salon4Men" }
+  },
+  "sameAs": [
+    "https://www.instagram.com/salon4men/",
+    "https://www.planity.com/salon-4men-06300-nice"
+  ]
+}
+</script>
 </head>
 <body>
 
 <!-- ══ NAV ══ -->
 <nav>
   <a href="#" class="nav-logo">
-    <img src="assets/images/logo/logo_vecto_s4m.svg" alt="Salon4Men" style="height:70px; width:auto; object-fit:contain;">
+    <img src="assets/images/logo/logo_vecto_s4m.svg" alt="Salon4Men" width="157" height="70" style="height:70px; width:auto; object-fit:contain;">
   </a>
 
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
-    <li><a href="#services">Conseils</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
     <li><a href="https://www.planity.com/salon-4men-06300-nice" target="_blank" rel="noopener" class="nav-cta">Réservation</a></li>
   </ul>
 </nav>
@@ -28,13 +103,13 @@
   <div class="hero-left">
     <div class="hero-tag">
       <span class="diamond"></span>
-      <span>For Gentlemen's — Nice</span>
+      <h1>Coiffeur &amp; Barbier Homme à Nice</h1>
       <span class="diamond"></span>
     </div>
 
-    <h1 class="hero-quote">
+    <p class="hero-quote">
       « On ne choisit pas<br>le moment. Mais on peut<br>choisir d'être <em>prêt.</em> »
-    </h1>
+    </p>
 
     <div class="hero-divider">
       <div class="hero-divider-line"></div>
@@ -55,8 +130,9 @@
         muted 
         loop 
         playsinline 
-        preload="metadata"
-        poster="assets/images/hero/hero-poster.webp"   
+        preload="none"
+        width="1920" height="1080"
+        poster="assets/images/hero/hero-poster.webp"
         style="width:100%; height:100%; object-fit:cover;">
         
         <source src="assets/images/hero/hero-video.webm" type="video/webm">
@@ -81,11 +157,11 @@
           <div class="ba-slide active">
             <div class="ba-images">
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba1-avant.webp" loading="lazy" decoding="async" alt="Client avant sa coupe et sa taille de barbe au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba1-avant.webp" loading="lazy" decoding="async" alt="Client avant sa coupe et sa taille de barbe au Salon4Men">
                 <span class="ba-label">Avant</span>
               </div>
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba1-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe et sa barbe sculptée au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba1-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe et sa barbe sculptée au Salon4Men">
                 <span class="ba-label">Après</span>
               </div>
             </div>
@@ -94,11 +170,11 @@
           <div class="ba-slide">
             <div class="ba-images">
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba2-avant.webp" loading="lazy" decoding="async" alt="Client avant sa coupe et la taille de sa barbe au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba2-avant.webp" loading="lazy" decoding="async" alt="Client avant sa coupe et la taille de sa barbe au Salon4Men">
                 <span class="ba-label">Avant</span>
               </div>
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba2-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe dégradée et sa barbe sculptée au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba2-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe dégradée et sa barbe sculptée au Salon4Men">
                 <span class="ba-label">Après</span>
               </div>
             </div>
@@ -107,11 +183,11 @@
           <div class="ba-slide">
             <div class="ba-images">
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba3-avant.webp" loading="lazy" decoding="async" alt="Client aux cheveux longs poivre et sel avant sa coupe au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba3-avant.webp" loading="lazy" decoding="async" alt="Client aux cheveux longs poivre et sel avant sa coupe au Salon4Men">
                 <span class="ba-label">Avant</span>
               </div>
               <div class="ba-img-wrap">
-                <img src="assets/images/transformations/ba3-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe courte coiffée en arrière au Salon4Men">
+                <img width="800" height="1066" src="assets/images/transformations/ba3-apres.webp" loading="lazy" decoding="async" alt="Le même client après sa coupe courte coiffée en arrière au Salon4Men">
                 <span class="ba-label">Après</span>
               </div>
             </div>
@@ -139,7 +215,7 @@
             <!-- ── Logo Salon4Men ── -->
             <div class="s4m-logo-block" style="padding: 18px 40px; justify-content: center; gap: 0; width: fit-content; margin: 0 auto 20px;">
               <img src="assets/images/logo/logo_vecto_s4m.svg" 
-                   alt="Salon4Men" 
+                   alt="Salon4Men" width="135" height="60"
                    style="height:60px; width:auto; object-fit:contain;">
             </div>
 
@@ -152,8 +228,8 @@
             <div class="gw-brand-name">SALON4MEN</div>
             <div class="gw-stars-row">
               <span class="gw-stars">★★★★★</span>
-              <span class="gw-score">4.8</span>
-              <span class="gw-count">(276 avis)</span>
+              <span class="gw-score">4,7</span>
+              <span class="gw-count">(281 avis)</span>
             </div>
             <div class="gw-sub">Salon de coiffure · Nice</div>
           </div>
@@ -196,7 +272,7 @@
             <div class="gw-avatar">LL</div>
             <div class="gw-reviewer-info">
               <span class="gw-reviewer-name">Lu La</span>
-              <span class="gw-reviewer-date">Il y a 5 jours</span>
+              <span class="gw-reviewer-date">Avis Google</span>
               <span class="gw-review-stars">★★★★★</span>
             </div>
             <div class="gw-review-google">
@@ -238,7 +314,7 @@
   <div class="services-grid">
     <!-- Coiffure -->
     <div class="service-card reveal">
-      <img src="assets/images/services/coiffure.webp" 
+      <img width="900" height="1200" src="assets/images/services/coiffure.webp" 
       alt="Coiffure homme" 
       style="width:100%; height:100%; object-fit:cover; display:block;">
       <div class="service-overlay">
@@ -266,7 +342,7 @@
 
     <!-- Barber -->
     <div class="service-card reveal" style="transition-delay:0.15s">
-      <img src="assets/images/services/barber.webp" 
+      <img width="900" height="1200" src="assets/images/services/barber.webp" 
       alt="Taille de barbe" 
       style="width:100%; height:100%; object-fit:cover; display:block;">
       <div class="service-overlay">
@@ -294,7 +370,7 @@
 
     <!-- Conseils -->
     <div class="service-card reveal" style="transition-delay:0.3s">
-      <img src="assets/images/services/conseils.webp" 
+      <img width="900" height="1200" src="assets/images/services/conseils.webp" 
       alt="Conseils coiffure homme" 
       style="width:100%; height:100%; object-fit:cover; display:block;">
       <div class="service-overlay">
@@ -322,6 +398,186 @@
   </div>
 </section>
 
+
+<!-- ══ CONSEILS ══ -->
+<section id="conseils">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">
+      <div class="section-eyebrow-line"></div>
+      <span>Nos conseils</span>
+      <div class="section-eyebrow-line"></div>
+    </div>
+    <h2 class="section-title">Les clés de votre <em>style</em></h2>
+    <p class="section-subtitle">Ce qu'on vous dit au fauteuil</p>
+  </div>
+
+  <div class="conseils-grid">
+    <div class="conseil-card reveal">
+      <div class="conseil-num">01</div>
+      <h3 class="conseil-title">Entre deux coupes</h3>
+      <p class="conseil-text">Un dégradé perd sa netteté en trois à quatre semaines. L'entretien des côtés, dix minutes, garde la forme sans toucher à la longueur et espace vos vraies coupes.</p>
+    </div>
+    <div class="conseil-card reveal" style="transition-delay:0.15s">
+      <div class="conseil-num">02</div>
+      <h3 class="conseil-title">Votre barbe au quotidien</h3>
+      <p class="conseil-text">Un shampoing doux plutôt qu'un savon, qui dessèche la peau en dessous. Une huile ou un baume sur barbe encore humide l'assouplit et calme les démangeaisons des premières semaines.</p>
+    </div>
+    <div class="conseil-card reveal" style="transition-delay:0.30s">
+      <div class="conseil-num">03</div>
+      <h3 class="conseil-title">La coupe qui vous va</h3>
+      <p class="conseil-text">La bonne coupe part de la forme de votre visage, pas d'une photo. Dites-nous comment vous vous coiffez le matin : on adapte la longueur à votre quotidien.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TARIFS ══ -->
+<section id="tarifs">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">
+      <div class="section-eyebrow-line"></div>
+      <span>Nos tarifs</span>
+      <div class="section-eyebrow-line"></div>
+    </div>
+    <h2 class="section-title">Coupe, barbe et <em>soins</em></h2>
+    <p class="section-subtitle">Tarifs du salon, à Nice</p>
+  </div>
+
+  <div class="tarifs-grid reveal">
+    <div class="tarif-card">
+      <div class="tarif-header">
+        <span class="diamond"></span>
+        <span class="tarif-name">Coiffure</span>
+      </div>
+      <ul class="tarif-list">
+        <li class="tarif-item">
+          <span class="tarif-item-name">Coupe classique — dégradé simple<span class="tarif-duration">20 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">28 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Dégradé à blanc — américain / taper<span class="tarif-duration">25 à 40 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">32 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Conseils visagistes + coupe<span class="tarif-duration">45 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">79 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Entretien des côtés<span class="tarif-duration">10 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">15 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Coupe + coloration cheveux<span class="tarif-duration">1 h</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">50 €</span>
+        </li>
+      </ul>
+    </div>
+    <div class="tarif-card">
+      <div class="tarif-header">
+        <span class="diamond"></span>
+        <span class="tarif-name">Barbe</span>
+      </div>
+      <ul class="tarif-list">
+        <li class="tarif-item">
+          <span class="tarif-item-name">Barbe rapide<span class="tarif-duration">15 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">15 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Rituel barbe — serviettes chaudes<span class="tarif-duration">30 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">26 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Rituel barbe XL<span class="tarif-duration">40 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">31 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Barbe + coloration barbe<span class="tarif-duration">45 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">45 €</span>
+        </li>
+      </ul>
+    </div>
+    <div class="tarif-card">
+      <div class="tarif-header">
+        <span class="diamond"></span>
+        <span class="tarif-name">Cheveux + barbe</span>
+      </div>
+      <ul class="tarif-list">
+        <li class="tarif-item">
+          <span class="tarif-item-name">Cheveux + barbe<span class="tarif-duration">50 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">50 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Cheveux + barbe + coloration barbe<span class="tarif-duration">1 h</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">69 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Coupe + barbe + colorations<span class="tarif-duration">1 h 30</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">95 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Transformation complète<span class="tarif-duration">2 h 30</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">249 €</span>
+        </li>
+      </ul>
+    </div>
+    <div class="tarif-card">
+      <div class="tarif-header">
+        <span class="diamond"></span>
+        <span class="tarif-name">Soins du visage</span>
+      </div>
+      <ul class="tarif-list">
+        <li class="tarif-item">
+          <span class="tarif-item-name">Patch points noirs<span class="tarif-duration">15 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">8 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Duo patchs<span class="tarif-duration">20 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">20 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Épilation visage — 2 zones<span class="tarif-duration">10 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">20 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Épilation visage — 3 zones<span class="tarif-duration">15 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">29 €</span>
+        </li>
+        <li class="tarif-item">
+          <span class="tarif-item-name">Soin X'trem vapeur — barbe + visage<span class="tarif-duration">45 min</span></span>
+          <span class="tarif-dots"></span>
+          <span class="tarif-price">72 €</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="reveal" style="max-width:900px;margin:40px auto 0;text-align:center;">
+    <p style="font-family:var(--font-body);font-size:14px;color:var(--silver);line-height:1.7;">
+      Tarifs à titre indicatif, à jour au 13 décembre 2026.<br>
+      Liste complète des prestations et réservation sur notre page Planity.
+    </p>
+    <div style="margin-top:24px;">
+      <a href="https://www.planity.com/salon-4men-06300-nice" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block;">Prendre rendez-vous</a>
+    </div>
+  </div>
+</section>
+
 <!-- ══ INFOS / CARTE ══ -->
 <section id="infos">
   <div class="section-header reveal">
@@ -337,7 +593,15 @@
     <div class="infos-left reveal">
       <div class="info-badge">
         <div class="info-badge-icon">📍</div>
-        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">Situé en centre ville</p>
+        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">
+          <strong>Salon4Men</strong><br>5 avenue de la République<br>06300 Nice
+        </p>
+      </div>
+      <div class="info-badge">
+        <div class="info-badge-icon">📞</div>
+        <p style="font-family: var(--font-body); font-size: 16.5px; font-style: normal; line-height: 1.7;">
+          <a href="tel:+33493567696" style="color:inherit;text-decoration:none;">04 93 56 76 96</a>
+        </p>
       </div>
       <div class="info-badge">
         <div class="info-badge-icon">🚊</div>
@@ -351,7 +615,6 @@
       <div style="margin-top:24px;padding:28px;background:rgba(4,32,71,0.4);border:1px solid rgba(197,122,48,0.15);">
         <div style="font-family:var(--font-display);font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--bronze);margin-bottom:16px;">Nous suivre</div>
         <div style="display:flex;gap:12px;">
-          <a href="#" class="social-icon"><span>f</span></a>
           <a href="https://www.instagram.com/salon4men/" target="_blank" rel="noopener" class="social-icon"><span>ig</span></a>
         </div>
       </div>
@@ -360,8 +623,8 @@
     <div class="map-frame reveal" style="transition-delay:0.2s">
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2884.2108243094576!2d7.283318899999999!3d43.7061676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12cddab69305a959%3A0xf587d5840de7ceee!2sSALON4MEN!5e0!3m2!1sfr!2sfr!4v1776030294484!5m2!1sfr!2sfr" width="800" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <div class="map-cta">
-        <span class="map-address">Nice, Alpes-Maritimes</span>
-        <a href="https://maps.google.com" target="_blank" class="map-directions">Itinéraire →</a>
+        <span class="map-address">5 avenue de la République, 06300 Nice</span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=SALON4MEN%2C%205%20avenue%20de%20la%20R%C3%A9publique%2C%2006300%20Nice" target="_blank" rel="noopener" class="map-directions">Itinéraire →</a>
       </div>
     </div>
   </div>
@@ -430,7 +693,6 @@
         <div class="social-row">
           <span class="social-label">Suivez-nous</span>
           <div class="social-icons">
-            <a href="#" class="social-icon"><span>f</span></a>
             <a href="https://www.instagram.com/salon4men/" target="_blank" rel="noopener" class="social-icon"><span>ig</span></a>
           </div>
         </div>
@@ -444,17 +706,17 @@
   <div class="footer-inner">
     <div class="footer-logo nav-logo" style="text-decoration:none;">
       <img src="assets/images/logo/logo_vecto_s4m.svg" 
-           alt="Salon4Men" 
+           alt="Salon4Men" width="135" height="60"
            style="height:60px; width:auto; object-fit:contain;">
     </div>
 
     <ul class="footer-links">
       <li><a href="#services">Services</a></li>
-            <li><a href="#">Mentions légales</a></li>
-      <li><a href="#">Confidentialité</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="mentions-legales.html#confidentialite">Confidentialité</a></li>
     </ul>
 
-    <p class="footer-copy">© 2025 Salon4Men — All rights reserved.</p>
+    <p class="footer-copy">© 2026 Salon4Men — All rights reserved.</p>
   </div>
 </footer>
 
